@@ -151,3 +151,5 @@ dependencies {
         app:oneItemValue="5"
         app:scaleTextColor="@color/colorPrimary"/>
 ```
+
+ [1]: http://oddbiem8l.bkt.clouddn.com/scale.gif
